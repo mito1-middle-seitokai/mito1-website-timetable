@@ -2,7 +2,12 @@
   "services": [
     {
       "name": "update-timetable",
-      "error": "Failed to get properties: Connection timed out\n",
+      "Result": "success",
+      "Id": "update-timetable.service",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
       "is_active": "active",
       "is_enabled": "enabled"
     }
@@ -11,7 +16,7 @@
     "image_count": 205,
     "last_image": "20261204-1.jpg",
     "images_synced": true,
-    "synced_at": "2026-12-04T22:39:38Z"
+    "synced_at": "2026-12-04T23:40:51Z"
   },
-  "generated_at": "2026-12-04T22:39:38Z"
+  "generated_at": "2026-12-04T23:40:51Z"
 }
